@@ -1,30 +1,31 @@
 # Christos Ioannidis
 
-Software Engineer focused on building reliable systems, understanding complexity,
-and turning abstract problems into working software.
+Software engineer based in Athens, Greece, interested in full-stack development, cloud infrastructure, software architecture and reliable product delivery.
 
-## Background
+## What I work on
 
-- MSc in *Advanced Informatics and Computing Systems*  
-  **Software Development & Artificial Intelligence**  
-  University of Piraeus
+- Multi-tenant web applications and microservices
+- Microsoft Azure infrastructure, CI/CD and application deployment
+- Web and mobile product development, identity management and data modeling
 
-- BSc in *Digital Systems*  
-  University of the Peloponnese
+## Selected public projects
 
-## Interests
+| Project | Focus |
+| --- | --- |
+| [Dynamic Traffic Signal Control](https://github.com/Xristosio/Dynamic-traffic-signal-control) | MSc thesis in progress: event-driven simulation with .NET, Kafka and PostgreSQL |
+| [Cloud Design Patterns](https://github.com/Xristosio/Cloud-Design-Patterns-with-CQRS-.NET-9) | CQRS, secure storage access, asynchronous workers and resilience patterns |
+| [Schedule Assistant – Backend](https://github.com/Xristosio/Schedule-Assistant-Backend-CQRS-.NET-9) / [Frontend](https://github.com/Xristosio/Schedule-Assistant-Frontend-React-TypeScript) | Personalized scheduling with .NET, React and TypeScript |
+| [Restaurant Booking System](https://github.com/Xristosio/Restaurant-Booking-System-Java) | Spring Boot, PostgreSQL, Redis, OAuth and QR-based reservations |
+| [Parallel Traffic Simulation](https://github.com/Xristosio/Parallel-Traffic-Simulation-MPI-Cellular-Automata) | C++, MPI and cellular automata |
+| [Galissea Digital Menu](https://github.com/Xristosio/galissea-digital-menu) | Bilingual, QR-accessible digital menu for a business in Syros |
 
-- System architecture and long-term evolution
-- Distributed systems and coordination
-- Cloud and infrastructure patterns
+These repositories include academic and personal projects. The technologies listed reflect the implementation context rather than a claim of expert-level proficiency in each language.
 
-Most of the repositories here are the result of:
-- academic work that required structured reasoning, or
-- personal exploration through building and experimenting.
+## Education
 
-## Contact
+- MSc candidate — Advanced Informatics and Computing Systems, Software Development and Artificial Intelligence, University of Piraeus
+- BSc — Digital Systems, University of the Peloponnese
 
-This profile serves as a long-term portfolio of my work and thinking.
+## Connect
 
-If you’re interested in discussing engineering, systems, or building
-something meaningful together, feel free to reach out.
+[LinkedIn](https://www.linkedin.com/in/christos-ioannidis-942bb6b8/) · [Email](mailto:ioannidis.c@outlook.com)
